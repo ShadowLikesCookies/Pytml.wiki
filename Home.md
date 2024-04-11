@@ -1,17 +1,28 @@
-Title: HTML Elements Creation and Management
-Introduction
-This package provides a set of functions to create, manage, and incrementally update HTML elements. It includes functions for creating div, h1, and p elements with custom attributes such as class, id, lang, style, and title. The package also includes functionality to read, increment, and write data to JSON files for tracking class and id values.
-Functions
-div_element(Text=None, Class=None, ID=None, Lang='EN', Style='', Title='', Is_Internal=False)
+# HTML Elements Creation and Management
+
+
+## Introduction
+
+
+
+This package provides a set of functions to create, manage, and incrementally update HTML elements.
+
+It includes functions for creating div, h1, and p elements with custom attributes such as class, id, lang, style, and title. 
+
+The package also includes functionality to read, increment, and write data to JSON files for tracking class and id values.
+## Functions:
+
+# div_element(Text=None, Class=None, ID=None, Lang='EN', Style='', Title='', Is_Internal=False)
+
 Creates a div element with the specified attributes and text content. If Is_Internal is set to True, the div element will not be written to the file.
-Parameters
-Text: str, optional. The text content of the div element.
-Class: str, optional. The class attribute of the div element.
-ID: str, optional. The id attribute of the div element.
-Lang: str, optional. The lang attribute of the div element.
-Style: str, optional. The style attribute of the div element.
-Title: str, optional. The title attribute of the div element.
-Is_Internal: bool, optional. If True, the div element will not be written to the file.
+## Parameters
+### ### ###  Text: str, optional. The text content of the div element.
+### ### ###  Class: str, optional. The class attribute of the div element.
+### ### ###  ID: str, optional. The id attribute of the div element.
+### ### ###  Lang: str, optional. The lang attribute of the div element.
+### ### ###  Style: str, optional. The style attribute of the div element.
+### ### ###  Title: str, optional. The title attribute of the div element.
+### ### ###  Is_Internal: bool, optional. If True, the div element will not be written to the file.
 Returns
 A string containing the div element with the specified attributes and text content.
 h1_element(Text=None, Class=None, ID=None, Lang='EN', Style='', Title='', Is_Internal=False)
@@ -68,10 +79,9 @@ A string containing the HTML element with the specified attributes and text cont
 Usage
 To use the provided functions, import them and call them as needed:
 python
-```
 from html_elements import *
 from v2.html_elements import *
 
 a = div_element(Text=h1_element(Text=p_element(Is_Internal=True), Is_Internal=True))
-```
-This will create a complex HTML structure using div, h1, and p elements with custom attributes and text content.
+
+This will create a complex HTML structure using div, h1, and p elements with custom attributes and text content. This organized documentation provides a clear overview of the functions, their parameters, and usage instructions for creating and managing HTML elements effectively.
